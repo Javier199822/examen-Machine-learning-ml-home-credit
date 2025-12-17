@@ -1,0 +1,67 @@
+{
+  "timestamp": "2025-12-16T19:05:49.173259",
+  "evaluation_dataset": {
+    "strategy": "stratified_sample",
+    "n_per_class": 15000,
+    "total_rows": 30000
+  },
+  "cv_auc_mean": 0.60635648,
+  "cv_auc_std": 0.01021482627603618,
+  "eval_auc": 0.6081426133333334,
+  "confusion_matrix": [
+    [
+      8530,
+      6470
+    ],
+    [
+      6168,
+      8832
+    ]
+  ],
+  "cv_confusion_matrices": [
+    [
+      [
+        2900,
+        2100
+      ],
+      [
+        2215,
+        2785
+      ]
+    ],
+    [
+      [
+        2914,
+        2086
+      ],
+      [
+        2027,
+        2973
+      ]
+    ],
+    [
+      [
+        2777,
+        2223
+      ],
+      [
+        2039,
+        2961
+      ]
+    ]
+  ],
+  "average_precision": 0.5979892387094206,
+  "outputs": {
+    "figures": [
+      "roc_curve.png",
+      "pr_curve.png",
+      "confusion_matrix.png",
+      "feature_importance_top25.png"
+    ],
+    "tables": [
+      "feature_importance_top25.csv",
+      "error_analysis_false_positives.csv",
+      "error_analysis_false_negatives.csv"
+    ]
+  }
+}

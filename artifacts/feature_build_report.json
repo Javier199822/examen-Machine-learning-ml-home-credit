@@ -1,0 +1,91 @@
+{
+  "timestamp": "2025-12-16T14:45:45.879922",
+  "steps": [
+    {
+      "table": "application_train",
+      "shape": [
+        307511,
+        122
+      ]
+    },
+    {
+      "table": "application_test",
+      "shape": [
+        307511,
+        121
+      ]
+    },
+    {
+      "table": "bureau",
+      "shape": [
+        1716428,
+        17
+      ]
+    },
+    {
+      "table": "bureau_balance",
+      "shape": [
+        27299925,
+        3
+      ]
+    },
+    {
+      "table": "previous_application",
+      "shape": [
+        1670214,
+        37
+      ]
+    },
+    {
+      "table": "POS_CASH_balance",
+      "shape": [
+        10001358,
+        8
+      ]
+    },
+    {
+      "table": "installments_payments",
+      "shape": [
+        13605401,
+        8
+      ]
+    },
+    {
+      "table": "credit_card_balance",
+      "shape": [
+        3840312,
+        23
+      ]
+    }
+  ],
+  "train_shape_final": [
+    307511,
+    552
+  ],
+  "test_shape_final": [
+    307511,
+    551
+  ],
+  "train_na_top20": {
+    "prev__RATE_INTEREST_PRIVILEGED__std": 0.9994341665826588,
+    "prev__RATE_INTEREST_PRIMARY__std": 0.9994341665826588,
+    "prev__RATE_INTEREST_PRIMARY__mean": 0.9850119182728423,
+    "prev__RATE_INTEREST_PRIVILEGED__min": 0.9850119182728423,
+    "prev__RATE_INTEREST_PRIMARY__min": 0.9850119182728423,
+    "prev__RATE_INTEREST_PRIMARY__max": 0.9850119182728423,
+    "prev__RATE_INTEREST_PRIVILEGED__max": 0.9850119182728423,
+    "prev__RATE_INTEREST_PRIVILEGED__mean": 0.9850119182728423,
+    "ccb__AMT_PAYMENT_CURRENT__std": 0.8028720923804352,
+    "ccb__AMT_DRAWINGS_OTHER_CURRENT__std": 0.8026314505822556,
+    "ccb__CNT_DRAWINGS_POS_CURRENT__std": 0.8026314505822556,
+    "ccb__AMT_DRAWINGS_ATM_CURRENT__std": 0.8026314505822556,
+    "ccb__AMT_DRAWINGS_POS_CURRENT__std": 0.8026314505822556,
+    "ccb__CNT_DRAWINGS_ATM_CURRENT__std": 0.8026314505822556,
+    "ccb__CNT_DRAWINGS_OTHER_CURRENT__std": 0.8026314505822556,
+    "ccb__AMT_PAYMENT_CURRENT__mean": 0.8014379973399326,
+    "ccb__AMT_PAYMENT_CURRENT__max": 0.8014379973399326,
+    "ccb__AMT_PAYMENT_CURRENT__min": 0.8014379973399326,
+    "ccb__CNT_DRAWINGS_POS_CURRENT__mean": 0.8011778440446032,
+    "ccb__AMT_DRAWINGS_POS_CURRENT__min": 0.8011778440446032
+  }
+}

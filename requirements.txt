@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+pyarrow
+fastapi
+uvicorn
+pydantic
+imbalanced-learn

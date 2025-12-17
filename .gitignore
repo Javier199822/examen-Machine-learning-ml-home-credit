@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+data/
+*.csv
+*.parquet
+
+
+artifacts/*.joblib
+artifacts/*.pkl
+artifacts/*.json
+artifacts/figures/
+
+# Logs
+*.log
